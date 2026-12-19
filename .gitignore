@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+venv/
+
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data (large, add locally)
+autos.csv
+
+# OS files
+.DS_Store
+Thumbs.db
